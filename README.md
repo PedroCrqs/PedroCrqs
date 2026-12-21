@@ -7,7 +7,7 @@ Welcome,
 - Software Engineering
 
 <div align="center">
-  <img height="48%" src="https://streak-stats.demolab.com?user=PedroCrqs&theme=tokyonight"/>
+  <img height="48%" src="https://streak-stats.demolab.com?user=PedroCrqs&theme=tokyonight&locale=pt"/>
   <img height="48%" src="https://github-stats-extended.vercel.app/api/top-langs?username=PedroCrqs&layout=donut&langs_count=4&theme=dracula"/>
 </div
     
@@ -50,4 +50,3 @@ Welcome,
 <a href="https://www.linkedin.com/in/pedro-cerqueira-03412336a/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
 
 </div>
-
