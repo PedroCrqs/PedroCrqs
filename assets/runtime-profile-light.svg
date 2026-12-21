@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="315" viewBox="0 0 920 315" role="img" aria-label="runtime_profile.json — Pedro Cerqueira">
+  <defs>
+    <clipPath id="termClipL">
+      <rect x="1" y="1" width="918" height="313" rx="12" />
+    </clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 13px; }
+      .ln { fill: #8c959f; font-size: 12px; }
+      .k { fill: #0284c7; font-weight: 600; }
+      .s { fill: #059669; }
+      .b { fill: #d97706; font-weight: 700; }
+      .p { fill: #57606a; }
+      .c { fill: #6e7781; font-style: italic; }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      .cursor { animation: blink 1.1s step-end infinite; }
+      .dot { animation: pulse 2.2s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#termClipL)">
+    <rect x="0" y="0" width="920" height="315" fill="#ffffff" />
+    <rect x="0" y="0" width="920" height="36" fill="#f6f8fa" />
+    <line x1="0" y1="36" x2="920" y2="36" stroke="#d0d7de" stroke-width="1" />
+
+    <circle cx="22" cy="18" r="5" fill="#ef4444" fill-opacity="0.82" />
+    <circle cx="38" cy="18" r="5" fill="#f59e0b" fill-opacity="0.82" />
+    <circle cx="54" cy="18" r="5" fill="#10b981" fill-opacity="0.85" />
+    <text x="460" y="22" text-anchor="middle" class="mono" font-size="12" fill="#57606a">runtime_profile.json</text>
+
+    <rect x="802" y="8" width="102" height="20" rx="10" fill="#059669" fill-opacity="0.10" stroke="#059669" stroke-opacity="0.35" stroke-width="1" />
+    <text x="853" y="22" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#059669">JSON · UTF-8</text>
+
+    <!-- Gutter -->
+    <rect x="0" y="37" width="46" height="242" fill="#f6f8fa" />
+    <line x1="46" y1="37" x2="46" y2="279" stroke="#d0d7de" stroke-width="1" />
+
+    <!-- Line Numbers & Code -->
+    <text x="34" y="62" text-anchor="end" class="mono ln">01</text>
+    <text x="60" y="62" class="mono p">{</text>
+
+    <text x="34" y="82" text-anchor="end" class="mono ln">02</text>
+    <text x="76" y="82" class="mono"><tspan class="k">"developer"</tspan><tspan class="p">:</tspan><tspan dx="7" class="s">"Pedro Cerqueira"</tspan><tspan class="p">,</tspan></text>
+
+    <text x="34" y="102" text-anchor="end" class="mono ln">03</text>
+    <text x="76" y="102" class="mono"><tspan class="k">"focus"</tspan><tspan class="p">:</tspan><tspan dx="7" class="s">"Back-end · REST APIs · Data Pipelines · Automation"</tspan><tspan class="p">,</tspan></text>
+
+    <text x="34" y="122" text-anchor="end" class="mono ln">04</text>
+    <text x="76" y="122" class="mono"><tspan class="k">"education"</tspan><tspan class="p">:</tspan><tspan dx="7" class="s">"Software Engineering @ UNICESUMAR (2026–2029)"</tspan><tspan class="p">,</tspan></text>
+
+    <text x="34" y="142" text-anchor="end" class="mono ln">05</text>
+    <text x="76" y="142" class="mono"><tspan class="k">"languages"</tspan><tspan class="p">:</tspan><tspan dx="7" class="p">[</tspan><tspan class="s">"Python"</tspan><tspan class="p">,</tspan><tspan dx="6" class="s">"JavaScript"</tspan><tspan class="p">,</tspan><tspan dx="6" class="s">"TypeScript"</tspan><tspan class="p">,</tspan><tspan dx="6" class="s">"SQL"</tspan><tspan class="p">,</tspan><tspan dx="6" class="s">"C"</tspan><tspan class="p">],</tspan></text>
+
+    <text x="34" y="162" text-anchor="end" class="mono ln">06</text>
+    <text x="76" y="162" class="mono"><tspan class="k">"backend_data"</tspan><tspan class="p">:</tspan><tspan dx="7" class="p">[</tspan><tspan class="s">"Node.js"</tspan><tspan class="p">,</tspan><tspan dx="6" class="s">"Express"</tspan><tspan class="p">,</tspan><tspan dx="6" class="s">"FastAPI"</tspan><tspan class="p">,</tspan><tspan dx="6" class="s">"PostgreSQL"</tspan><tspan class="p">,</tspan><tspan dx="6" class="s">"spaCy"</tspan><tspan class="p">],</tspan></text>
+
+    <text x="34" y="182" text-anchor="end" class="mono ln">07</text>
+    <text x="76" y="182" class="mono"><tspan class="k">"infra_ops"</tspan><tspan class="p">:</tspan><tspan dx="7" class="p">[</tspan><tspan class="s">"Docker"</tspan><tspan class="p">,</tspan><tspan dx="6" class="s">"Debian VPS"</tspan><tspan class="p">,</tspan><tspan dx="6" class="s">"SSH"</tspan><tspan class="p">,</tspan><tspan dx="6" class="s">"PM2"</tspan><tspan class="p">,</tspan><tspan dx="6" class="s">"Cloudflare Tunnel"</tspan><tspan class="p">],</tspan></text>
+
+    <text x="34" y="202" text-anchor="end" class="mono ln">08</text>
+    <text x="76" y="202" class="mono"><tspan class="k">"security_labs"</tspan><tspan class="p">:</tspan><tspan dx="7" class="p">[</tspan><tspan class="s">"Kali Linux"</tspan><tspan class="p">,</tspan><tspan dx="6" class="s">"Medusa"</tspan><tspan class="p">,</tspan><tspan dx="6" class="s">"Pentest"</tspan><tspan class="p">,</tspan><tspan dx="6" class="s">"AI Security"</tspan><tspan class="p">],</tspan></text>
+
+    <text x="34" y="222" text-anchor="end" class="mono ln">09</text>
+    <text x="76" y="222" class="mono"><tspan class="k">"domain_edge"</tspan><tspan class="p">:</tspan><tspan dx="7" class="s">"7 yrs Real Estate ops → production systems architecture"</tspan><tspan class="p">,</tspan></text>
+
+    <text x="34" y="242" text-anchor="end" class="mono ln">10</text>
+    <text x="76" y="242" class="mono"><tspan class="k">"available_for_hire"</tspan><tspan class="p">:</tspan><tspan dx="7" class="b">true</tspan><tspan dx="14" class="c">// open to Back-end opportunities</tspan></text>
+
+    <text x="34" y="262" text-anchor="end" class="mono ln">11</text>
+    <text x="60" y="262" class="mono p">}</text>
+    <rect x="74" y="250" width="8" height="15" rx="1" fill="#059669" class="cursor" />
+
+    <!-- Footer Bar -->
+    <rect x="0" y="279" width="920" height="36" fill="#f6f8fa" />
+    <line x1="0" y1="279" x2="920" y2="279" stroke="#d0d7de" stroke-width="1" />
+    <text x="20" y="301" class="mono" font-size="11.5" fill="#24292f">
+      <tspan fill="#6e7781">workstation:</tspan> Arch Linux (SwayFX) · <tspan fill="#6e7781">server:</tspan> Debian 13 VPS
+    </text>
+    <circle cx="766" cy="297" r="3.5" fill="#059669" class="dot" />
+    <text x="777" y="301" class="mono" font-size="11.5" font-weight="600" fill="#059669">pedrocerqueira.io</text>
+  </g>
+
+  <rect x="1" y="1" width="918" height="313" rx="12" fill="none" stroke="#d0d7de" stroke-width="1.5" />
+</svg>

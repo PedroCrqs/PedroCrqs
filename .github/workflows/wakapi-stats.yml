@@ -1,0 +1,41 @@
+name: Update Wakapi Coding Telemetry
+
+on:
+  schedule:
+    - cron: "0 7 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-wakapi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Sync Wakapi stats into READMEs
+        env:
+          WAKAPI_API_KEY: ${{ secrets.WAKAPI_API_KEY }}
+          WAKAPI_API_URL: ${{ vars.WAKAPI_API_URL || 'https://wakapi.dev/api/compat/wakatime/v1' }}
+          WAKAPI_RANGE: ${{ vars.WAKAPI_RANGE || 'last_30_days' }}
+        run: python3 scripts/update_wakapi.py
+
+      - name: Commit updated telemetry
+        run: |
+          if git diff --quiet README.md README.pt-br.md; then
+            echo "No telemetry changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md README.pt-br.md
+          git commit -m "chore(wakapi): refresh coding telemetry"
+          git push

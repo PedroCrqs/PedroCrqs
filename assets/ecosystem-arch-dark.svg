@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="328" viewBox="0 0 1000 328" role="img" aria-label="Production Ecosystem Architecture — Debian VPS">
+  <defs>
+    <clipPath id="archClip">
+      <rect x="1" y="1" width="998" height="326" rx="14" />
+    </clipPath>
+    <style>
+      .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes flow {
+        to { stroke-dashoffset: -28; }
+      }
+      .wire {
+        stroke-dasharray: 7 7;
+        animation: flow 1.8s linear infinite;
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#archClip)">
+    <rect x="0" y="0" width="1000" height="328" fill="#080b10" />
+    <rect x="0" y="0" width="1000" height="36" fill="#0e131b" />
+    <line x1="0" y1="36" x2="1000" y2="36" stroke="#1d2635" stroke-width="1" />
+
+    <text x="22" y="22" class="mono" font-size="11.5" font-weight="600" fill="#34d399">
+      // PRODUCTION_ECOSYSTEM <tspan fill="#6c7a8e">· Debian 13 Linux VPS · Docker + PM2 + Cloudflare Tunnel</tspan>
+    </text>
+    <text x="978" y="22" text-anchor="end" class="mono" font-size="11" fill="#9aa7b8">4 interconnected systems</text>
+
+    <!-- Left Core Hub: imoveis-database -->
+    <g transform="translate(24, 56)">
+      <rect x="0" y="0" width="286" height="248" rx="10" fill="#0e131b" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.5" />
+      <rect x="14" y="14" width="150" height="20" rx="5" fill="#34d399" fill-opacity="0.14" />
+      <text x="22" y="28" class="mono" font-size="10.5" font-weight="700" fill="#34d399">04 · SYSTEM OF RECORD</text>
+
+      <text x="16" y="58" class="mono" font-size="18" font-weight="700" fill="#eef2f7">imoveis-database</text>
+      <text x="16" y="78" class="sans" font-size="12.5" font-weight="600" fill="#38bdf8">PostgreSQL 16 + Python Rich TUI</text>
+
+      <line x1="16" y1="92" x2="270" y2="92" stroke="#1d2635" stroke-width="1" />
+
+      <text x="16" y="114" class="mono" font-size="11.5" fill="#eef2f7">• Single Source of Truth</text>
+      <text x="26" y="131" class="sans" font-size="11.5" fill="#9aa7b8">10 tables, 3 triggers, 27 RJ neighborhoods</text>
+
+      <text x="16" y="156" class="mono" font-size="11.5" fill="#eef2f7">• Interactive Rich TUI CLI</text>
+      <text x="26" y="173" class="sans" font-size="11.5" fill="#9aa7b8">14 CRUD &amp; dry-run sync ops (psycopg3)</text>
+
+      <text x="16" y="198" class="mono" font-size="11.5" fill="#eef2f7">• Google Drive Media Pipeline</text>
+      <text x="26" y="215" class="sans" font-size="11.5" fill="#9aa7b8">rclone incremental sync + public links</text>
+
+      <rect x="16" y="222" width="254" height="18" rx="5" fill="#34d399" fill-opacity="0.12" />
+      <text x="143" y="234" text-anchor="middle" class="mono" font-size="10" fill="#34d399">public.imoveis · imoveis-net (Docker)</text>
+    </g>
+
+    <!-- Animated Connectors -->
+    <path d="M 310 180 C 348 180, 344 92, 386 92" fill="none" stroke="#34d399" stroke-width="2" class="wire" />
+    <path d="M 310 180 L 386 180" fill="none" stroke="#38bdf8" stroke-width="2" class="wire" />
+    <path d="M 310 180 C 348 180, 344 268, 386 268" fill="none" stroke="#a78bfa" stroke-width="2" class="wire" />
+    <circle cx="310" cy="180" r="4.5" fill="#34d399" />
+    <circle cx="386" cy="92" r="4" fill="#34d399" />
+    <circle cx="386" cy="180" r="4" fill="#38bdf8" />
+    <circle cx="386" cy="268" r="4" fill="#a78bfa" />
+
+    <!-- Consumer 01: sentinel_bot -->
+    <g transform="translate(390, 54)">
+      <rect x="0" y="0" width="586" height="76" rx="10" fill="#0e131b" stroke="#1d2635" stroke-width="1.2" />
+      <rect x="0" y="0" width="4" height="76" rx="2" fill="#34d399" />
+      <text x="18" y="24" class="mono" font-size="14" font-weight="700" fill="#eef2f7">
+        01 · sentinel_bot <tspan font-size="11.5" font-weight="500" fill="#34d399">· Event-Driven NLP &amp; Graph Pipeline</tspan>
+      </text>
+      <text x="18" y="45" class="mono" font-size="11.5" fill="#38bdf8">
+        Node.js Collector → RabbitMQ (AMQP) → Python / spaCy NLP → Neo4j Cypher v2 → Egress
+      </text>
+      <text x="18" y="64" class="sans" font-size="11.5" fill="#9aa7b8">
+        SHA-256 inventory sync · 67 neighborhoods &amp; 249 condos ontology · 96 unit tests · zero LLM API cost
+      </text>
+    </g>
+
+    <!-- Consumer 02: wpp-scheduler -->
+    <g transform="translate(390, 142)">
+      <rect x="0" y="0" width="586" height="76" rx="10" fill="#0e131b" stroke="#1d2635" stroke-width="1.2" />
+      <rect x="0" y="0" width="4" height="76" rx="2" fill="#38bdf8" />
+      <text x="18" y="24" class="mono" font-size="14" font-weight="700" fill="#eef2f7">
+        02 · wpp-scheduler <tspan font-size="11.5" font-weight="500" fill="#38bdf8">· Multi-Account Anti-Ban Dispatcher</tspan>
+      </text>
+      <text x="18" y="45" class="mono" font-size="11.5" fill="#34d399">
+        3× Docker Workers → Atomic ON CONFLICT → 14 Slots + Jitter → Post-Send Cycle Commit
+      </text>
+      <text x="18" y="64" class="sans" font-size="11.5" fill="#9aa7b8">
+        5 anti-ban layers (Fisher-Yates, Unicode, delays) · excludeClasses geo-routing · Chromium watchdog
+      </text>
+    </g>
+
+    <!-- Consumer 03: site-de-parcerias -->
+    <g transform="translate(390, 230)">
+      <rect x="0" y="0" width="586" height="76" rx="10" fill="#0e131b" stroke="#1d2635" stroke-width="1.2" />
+      <rect x="0" y="0" width="4" height="76" rx="2" fill="#a78bfa" />
+      <text x="18" y="24" class="mono" font-size="14" font-weight="700" fill="#eef2f7">
+        03 · site-de-parcerias <tspan font-size="11.5" font-weight="500" fill="#a78bfa">· Real-Time Partner Showcase API</tspan>
+      </text>
+      <text x="18" y="45" class="mono" font-size="11.5" fill="#38bdf8">
+        Express 5 (PM2) → SQL JOINs → 12h Drive API v3 Cache → Cloudflare Tunnel (HTTPS)
+      </text>
+      <text x="18" y="64" class="sans" font-size="11.5" fill="#9aa7b8">
+        Live at majesto-parcerias.com.br · Google CDN photo offload (100 imgs/listing) · zero open app ports
+      </text>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="998" height="326" rx="14" fill="none" stroke="#1d2635" stroke-width="1.5" />
+</svg>
