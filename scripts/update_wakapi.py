@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sync coding time telemetry from Wakapi into README.md and README.pt-br.md.
+"""Sync coding time telemetry from Wakapi into README.md and README.en.md.
 
 Uses only the Python standard library so GitHub Actions executes with zero
 third-party dependencies. Requires the WAKAPI_API_KEY environment variable
@@ -179,8 +179,8 @@ def main() -> int:
         return 1
 
     targets = [
-        (REPO_ROOT / "README.md", "en"),
-        (REPO_ROOT / "README.pt-br.md", "pt"),
+        (REPO_ROOT / "README.md", "pt"),
+        (REPO_ROOT / "README.en.md", "en"),
     ]
     changed = False
     for target_path, lang in targets:

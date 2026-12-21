@@ -30,12 +30,12 @@ jobs:
 
       - name: Commit updated telemetry
         run: |
-          if git diff --quiet README.md README.pt-br.md; then
+          if git diff --quiet README.md README.en.md; then
             echo "No telemetry changes to commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md README.pt-br.md
+          git add README.md README.en.md
           git commit -m "chore(wakapi): refresh coding telemetry"
           git push
