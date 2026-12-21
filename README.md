@@ -31,16 +31,6 @@
 
 Desenvolvedor **Back-end** no Rio de Janeiro, estudante de **Engenharia de Software** (`UNICESUMAR · 2026–2029`), especializado na construção de **APIs REST**, **pipelines de dados**, **automações** e **sistemas em produção em servidores Linux/VPS** utilizando **Python**, **Node.js**, **PostgreSQL** e **Docker**.
 
-<details>
-<summary><strong>Formação, Certificações &amp; Idiomas</strong></summary>
-<br />
-
-- **Graduação:** Engenharia de Software (cursando) — *UNICESUMAR (2026 – 2029)*
-- **Certificações:** Santander Cibersegurança do Zero à Prática (37h / DIO) · Bootcamp Python Santander 2025 (1º e 2º sem. — Ciência de Dados / DIO) · Accenture Análise e Automação com Python (DIO) · Git &amp; GitHub (DIO) · Prompt Responsável (Santander Open Academy)
-- **Idiomas:** Português *(Nativo)* · Inglês *(Intermediário)*
-
-</details>
-
 ---
 
 ### `// SISTEMAS_EM_PRODUÇÃO`

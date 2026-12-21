@@ -31,16 +31,6 @@
 
 **Back-end Developer** based in Rio de Janeiro and **Software Engineering** undergraduate (`UNICESUMAR · 2026–2029`), specialized in building **REST APIs**, **data pipelines**, **automation**, and **Linux/VPS production systems** with **Python**, **Node.js**, **PostgreSQL**, and **Docker**.
 
-<details>
-<summary><strong>Education, Certifications &amp; Languages</strong></summary>
-<br />
-
-- **Degree:** B.Sc. in Software Engineering (in progress) — *UNICESUMAR (2026 – 2029)*
-- **Certifications:** Santander Cybersecurity from Zero to Practice (37h / DIO) · Santander Python Bootcamp 2025 (1st &amp; 2nd sem. — Data Science / DIO) · Accenture Data Analysis &amp; Automation with Python (DIO) · Git &amp; GitHub (DIO) · Responsible Prompting (Santander Open Academy)
-- **Languages:** Portuguese *(Native)* · English *(Intermediate)*
-
-</details>
-
 ---
 
 ### `// PRODUCTION_SYSTEMS`
